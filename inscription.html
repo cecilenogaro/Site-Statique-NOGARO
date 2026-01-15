@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Inscription</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><h1>Billeterie Tournoi de France 2026</h1></header>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="evenement.html">L'Événement</a>
+        <a href="programme.html">Programme</a>
+        <a href="infos.html">Infos Pratiques</a>
+        <a href="inscription.html">Inscription</a>
+    </nav>
+
+    <section>
+        <h2>Informations personnelles</h2>
+        <form action="#">
+            <label for="nom">Nom :</label>
+            <input type="text" id="nom" name="nom" required>
+
+            <label for="prénom">Prénom :</label>
+            <input type="text" id="prénom" name="prénom" required>
+
+            <label for="email">Email :</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="téléphone">Téléphone :</label>
+            <input type="téléphone" id="téléphone" name="téléphone" required>
+
+        <h2>Choix de la session</h2>
+            <label for="role">Date :</label>
+            <select id="role">
+                <option value="vendredi 09 janvier 2026">Vendredi 09 Janvier 2026</option>
+                <option value="dimanche 11 janvier 2026">Dimanche 11 Janvier 2026</option>
+            </select>
+            <label for="role">Catégorie de place :</label>
+            <select id="role">
+                <option value="categorie or">Catégorie Or</option>
+                <option value="categorie 1">Catégorie 1</option>
+                <option value="categorie 2">Catégorie 2</option>
+                <option value="tribunes supporters">Tribunes Supporters</option>
+                <option value="acces pmr">Accès PMR</option>
+            </select>
+
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+</body>
+</html>
